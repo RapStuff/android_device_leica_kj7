@@ -13,8 +13,7 @@ PRODUCT_PACKAGES += \
     privapp-permissions-miuicamera.xml \
     default-permissions-miuicamera.xml \
     miuicamera-hiddenapi-package-whitelist.xml \
-    sceneDetection.xml \
-    android.hardware.camera.raw.xml
+    sceneDetection.xml
 
 # Prebuilt native libraries for MiuiCamera and MiuiExtraPhoto
 # (kept separated per app because libc++_shared.so and libyuv.so differ between apps)
