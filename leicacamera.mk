@@ -24,8 +24,7 @@ PRODUCT_COPY_FILES += \
 # SystemExt properties
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.sys.miui.sdk.dbg=1 \
-    ro.com.google.lens.oem_camera_package=com.android.camera \
-    ro.product.marketname=TECNO SPARK 20 Pro+
+    ro.com.google.lens.oem_camera_package=com.android.camera
 
 # Vendor properties
 PRODUCT_VENDOR_PROPERTIES += \
